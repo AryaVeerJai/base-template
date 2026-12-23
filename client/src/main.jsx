@@ -54,7 +54,7 @@ function Users() {
   if (!data) return <p>{error || 'Loading…'}</p>;
   return (
     <section className="card">
-      <h2>Users ({data.used} of {data.maxUsers} approved)</h2>
+      <h2>Users ({data.used} of {data.maxUsers} active)</h2>
       {error && <p className="error">{error}</p>}
       {data.users.map((u) => (
         <div className="row" key={u._id}>
